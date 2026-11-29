@@ -79,7 +79,7 @@ let mem=null,S;
 try{mem=JSON.parse(localStorage.getItem(SK))}catch(e){}
 S=Object.assign(DEF(),mem);
 // ⬇ Compte en ligne : colle ici l’URL et la clé « anon » de ton projet Supabase (vides = mode local)
-const SB_URL='',SB_KEY='';
+const SB_URL='https://ptmoycglhhokeyjqfeja.supabase.co',SB_KEY='sb_publishable_bs0BmN_EJiyTdZyatdzU4A_uMmuJQ27';
 let sb=null,uid=null,sy,gm='in',pubs=[],vp='';
 try{if(SB_URL&&window.supabase)sb=supabase.createClient(SB_URL,SB_KEY)}catch(e){}
 const save=()=>{try{localStorage.setItem(SK,JSON.stringify(S))}catch(e){mem=S}
